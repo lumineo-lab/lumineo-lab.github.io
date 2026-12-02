@@ -358,3 +358,11 @@ p { margin: 0; }
 .tbl th { background: var(--steel); font-weight: 600; color: var(--ink); }
 .tbl td { color: var(--ink-2); }
 .tbl th[scope="row"] { white-space: nowrap; width: 1%; }
+
+/* 관상감 화면 미리보기 */
+.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(10px, 2vw, 24px); margin-top: 36px; }
+.shots figure { margin: 0; text-align: center; }
+.shots img { width: 100%; height: auto; border-radius: 18px; border: 1px solid rgba(240,206,128,.35); box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.shots figcaption { font-family: var(--serif); font-size: 15px; color: var(--gw-muted); margin-top: 10px; }
+.shots-note { font-size: 14px; color: var(--gw-muted); text-align: center; margin-top: 18px; }
+@media (max-width: 720px) { .shots { grid-template-columns: repeat(2, 1fr); } }
