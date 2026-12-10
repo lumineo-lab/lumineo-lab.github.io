@@ -186,5 +186,17 @@
   </div>
 </footer>
 <script>{document.addEventListener('click',e=>{for(const d of document.querySelectorAll('details.fam[open],details.nav-sm[open]'))if(!d.contains(e.target))d.removeAttribute('open')});document.addEventListener('keydown',e=>{if(e.key==='Escape')for(const d of document.querySelectorAll('details[open]'))d.removeAttribute('open')})}</script>
+<script>
+/* 첫 화면 배경 영상: 동작 줄이기·데이터 절약 설정이면 넣지 않음 */
+(function () {
+  var hero = document.querySelector(".hero"); if (!hero) return;
+  if ((window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) || (navigator.connection && navigator.connection.saveData)) return;
+  var v = document.createElement("video");
+  v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true; v.preload = "metadata";
+  v.setAttribute("muted", ""); v.setAttribute("playsinline", ""); v.setAttribute("aria-hidden", "true");
+  v.className = "hero-bg"; v.poster = "assets/lumineo_bg.jpg"; v.src = "assets/lumineo_bg.mp4";
+  hero.classList.add("has-bg"); hero.insertBefore(v, hero.firstChild);
+})();
+</script>
 </body>
 </html>
