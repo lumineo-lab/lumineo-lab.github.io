@@ -1,0 +1,5 @@
+{
+  "min_version": "1.0.0",
+  "latest_version": "1.0.2",
+  "note": "관상감 앱 업데이트 안내 설정. min_version 미만은 필수 업데이트, latest_version 미만은 버전당 1회 선택 안내 (1.0.3부터 앱이 읽음)"
+}
