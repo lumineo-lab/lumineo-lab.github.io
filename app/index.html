@@ -22,7 +22,7 @@
   .btn{display:block;margin:26px 0 12px;padding:17px 18px;border-radius:14px;
        background:#b8322a;color:#fff;font-size:18px;font-weight:700;text-decoration:none}
   .btn:active{opacity:.85}
-  .note{font-size:13px;color:#9c8f7b;line-height:1.6}
+  .note{display:none;font-size:13px;color:#9c8f7b;line-height:1.6}
   .foot{margin-top:34px;font-size:12px;color:#7d7262;line-height:1.6}
   .foot a{color:#9c8f7b}
 </style>
@@ -33,7 +33,7 @@
   <h1>관상감</h1>
   <p class="sub">얼굴 사진 한 장으로 재미있게 보는<br>관상·궁합 앱</p>
   <a id="go" class="btn" href="https://play.google.com/store/apps/details?id=kr.co.lumineo.gwansanggam">Google Play에서 무료로 받기</a>
-  <p class="note">자동으로 넘어가지 않으면 위 버튼을 눌러 주세요.</p>
+  <p id="note" class="note">자동으로 넘어가지 않으면 위 버튼을 눌러 주세요.</p>
   <p class="foot">재미로 보는 콘텐츠이며 결과를 단정하지 않습니다.<br>
     <a href="../gwansanggam/">앱 소개</a> · <a href="../gwansanggam/privacy.html">개인정보처리방침</a><br>
     (주)루미네오 · lumineo.co.kr</p>
@@ -52,7 +52,11 @@
   var ua=navigator.userAgent||'';
   var android=/Android/i.test(ua);
   btn.href=android?intent:web;
-  if(android){setTimeout(function(){location.href=intent;},400);}
+  if(android){
+    var note=document.getElementById('note');
+    if(note){note.style.display='block';}
+    setTimeout(function(){location.href=intent;},400);
+  }
 })();
 </script>
 </body>
