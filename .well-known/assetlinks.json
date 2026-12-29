@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "kr.co.lumineo.gwansanggam",
+      "sha256_cert_fingerprints": [
+        "73:6A:F9:70:38:7C:EA:1E:29:D8:09:AF:AA:E8:4E:5B:A3:9C:60:86:45:31:A7:E1:6E:7A:08:6A:F8:D1:82:29",
+        "78:84:34:CB:7E:73:81:71:E9:33:73:3C:1E:A2:87:60:91:1F:A6:5C:7A:FC:7F:BD:EB:B4:AA:EC:92:15:A4:2D",
+        "1C:F7:0B:FB:1F:B4:F4:A9:5B:41:88:58:69:58:0A:CC:18:34:B0:E8:21:74:FA:5D:EC:B5:DF:2C:51:35:72:9D"
+      ]
+    }
+  }
+]
